@@ -1,5 +1,5 @@
 # Secure2.7Mysql
-
+This is a sample project to show how we can ennable spring security with spring-boot 2.7
 
 
 ## Getting started
