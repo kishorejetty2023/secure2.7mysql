@@ -1,4 +1,4 @@
-# test
+# Secure2.7Mysql
 
 
 
@@ -15,14 +15,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/kishore87jetty/test.git
+git remote add origin https://gitlab.com/kishore87jetty/secure2.7mysql.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-- [ ] [Set up project integrations](https://gitlab.com/kishore87jetty/test/-/settings/integrations)
+- [ ] [Set up project integrations](https://gitlab.com/kishore87jetty/secure2.7mysql/-/settings/integrations)
 
 ## Collaborate with your team
 
